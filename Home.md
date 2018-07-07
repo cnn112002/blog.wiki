@@ -33,5 +33,12 @@ Meta Mask 主要界面如下
 ![Meta Mask 主界面](./blog-2.jpg)
 
 
+下面介绍下Meta Mask主要的几个部分。
+![Meta Mask 主界面-详细介绍1](./blog-3.jpg)  
+         
+上图的黑框1是以太网切换按钮，通过三角下拉钮可以切换以主网、测试网和私链。黑框2里是账户余额，以ETH及美元（USD）为单位显示。黑框3里显示的是账户相关的交易信息，包括：交易日期，对方账户，交易金额。
 
 
+![Meta Mask 主界面-详细介绍2](./blog-4.jpg)  
+         
+上图的黑框1里的“...”按钮，是账户相关的菜单功能，“View account on Etherscan”是查看账户交易明细，“Copy Address to clipboard”拷贝地址到剪切板，“Show QR Code” 显示账户二维码，“Export Private Key” 导出私钥。
