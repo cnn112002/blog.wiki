@@ -42,3 +42,11 @@ Meta Mask 主要界面如下
 ![Meta Mask 主界面-详细介绍2](./blog-4.jpg)  
          
 上图的黑框1里的“...”按钮，是账户相关的菜单功能，“View account on Etherscan”是查看账户交易明细，“Copy Address to clipboard”拷贝地址到剪切板，“Show QR Code” 显示账户二维码，“Export Private Key” 导出私钥。
+
+
+
+###1.2 以太坊相关应用（猫咪）
+以太坊上Dapps数量现在比较多了，通过https://www.stateofthedapps.com/ 可以看到Dapps的详情。除了以太币，以太坊比较著名的应用是谜恋猫（CryptoKitties）https://www.cryptokitties.co/。这个游戏需要先安装Meta Mask ，然后创建账户，需要将12个字的助记词离线保存，只有Meta Mask登录后，账户有充入以太币，可以开始游戏啦。  
+谜恋猫模拟真实世界的养猫，在猫市上买入猫咪，可以繁殖，育种，买出猫咪。猫可以多卖钱，那为啥称之为Dapps呢，那是因为买入，买出等操作都是写入以太链的，并且需要支付以太币，来完成游戏的操作。
+那有人可能会好奇，玩谜恋猫可以像玩以太币一样赚钱吗，这个不好说，谜恋猫就是游戏，玩游戏赚不赚钱，取决于玩的人哈，笔者是玩游戏花钱的人：）。
+![CryptoKitties 主界面](./blog-5.jpg)  
